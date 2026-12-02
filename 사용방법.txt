@@ -1,0 +1,6 @@
+﻿1. ZIP 압축 해제
+2. Windows에 Python 3 설치 (py 명령 사용 가능해야 함)
+3. make_images.bat 더블 클릭 (인터넷 연결 필요)
+4. Completed: 15 / 15 확인
+5. index.html과 img 폴더만 GitHub에 업로드
+이미지 생성 실패 시 기존 원본 URL을 대신 사용합니다.
